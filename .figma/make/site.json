@@ -1,1 +1,7 @@
-{}
+{
+  "title": "Solace Hair Studio — Cut, Colour & Gloss in Singapore (demo)",
+  "description": "Concept demo for an editorial hair studio in Singapore: signature cuts, colour, gloss rituals and WhatsApp booking.",
+  "language": "en",
+  "robots": { "index": false },
+  "openGraph": { "image": "https://haha24008a-sys.github.io/solace-demo/assets/solace-editorial.webp" }
+}
